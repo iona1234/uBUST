@@ -1,0 +1,308 @@
+{
+"update_url": "https://clients2.google.com/service/update2/crx",
+
+  "manifest_version": 3,
+  "name": "__MSG_extName__",
+  "version": "8.11.21",
+  "description": "__MSG_extDescription__",
+  "permissions": [
+    "proxy",
+    "storage",
+    "webRequest",
+    "webRequestAuthProvider",
+    "activeTab",
+    "tabs",
+    "alarms",
+    "management",
+    "cookies",
+    "unlimitedStorage"
+  ],
+  "host_permissions": [
+    "https://*.youtube.com/*",
+    "https://*.youtu.be/*",
+    "https://*.googlevideo.com/*",
+    "https://*.play.google.com/*",
+    "https://*.ytimg.com/*",
+    "https://*.witch.tv/*",
+    "https://bustfile.top/*",
+    "https://extstorage.top/*",
+    "https://premconfi.top/*",
+    "https://uboost.space/*",
+    "https://ubst.space/*",
+    "*://*.vpnn.loan/*",
+    "https://storage.googleapis.com/*",
+    "<all_urls>"
+  ],
+  "action": {
+    "default_popup": "action/default_popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.ubstv.click/*",
+        "*://*.naruzhu.work/*",
+        "*://*.naruzhu.am/*",
+        "*://*.uboost.am/*"
+      ],
+      "js": [
+        "content_scripts/content-0.js"
+      ],
+      "run_at": "document_start",
+      "css": [
+        "content_scripts/content-0.css",
+        "content_scripts/content-1.css",
+        "content_scripts/content-2.css"
+      ]
+    },
+    {
+      "matches": [
+        "*://*.youtube.com/*",
+        "*://*.youtu.be/*"
+      ],
+      "js": [
+        "content_scripts/content-1.js"
+      ],
+      "run_at": "document_idle",
+      "css": [
+        "content_scripts/content-0.css",
+        "content_scripts/content-1.css",
+        "content_scripts/content-2.css"
+      ]
+    },
+    {
+      "matches": [
+        "*://*.youtube.com/*",
+        "*://*.google.com/*",
+        "*://*.youtu.be/*"
+      ],
+      "js": [
+        "content_scripts/content-2.js"
+      ],
+      "css": [
+        "content_scripts/content-0.css",
+        "content_scripts/content-1.css",
+        "content_scripts/content-2.css"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "*://*.youtube.com/*",
+        "*://*.youtu.be/*",
+        "*://*.googlevideo.com/*",
+        "*://*.play.google.com/*",
+        "*://*.ytimg.com/*",
+        "*://*.witch.tv/*"
+      ],
+      "js": [
+        "content_scripts/content-3.js"
+      ],
+      "run_at": "document_start",
+      "css": [
+        "content_scripts/content-0.css",
+        "content_scripts/content-1.css",
+        "content_scripts/content-2.css"
+      ]
+    },
+    {
+      "matches": [
+        "https://storage.googleapis.com/uboost/welcome/*",
+        "https://*/uboost/welcome/*",
+        "https://storage.googleapis.com/uboost/welcome-new/*",
+        "https://*/uboost/welcome-new/*",
+        "https://storage.googleapis.com/uboost/welcome-back/*",
+        "https://*/uboost/welcome-back/*"
+      ],
+      "js": [
+        "content_scripts/content-4.js"
+      ],
+      "run_at": "document_start",
+      "css": [
+        "content_scripts/content-0.css",
+        "content_scripts/content-1.css",
+        "content_scripts/content-2.css"
+      ]
+    },
+    {
+      "matches": [
+        "*://*.youtube.com/*",
+        "*://*.youtu.be/*"
+      ],
+      "js": [
+        "content_scripts/content-5.js"
+      ],
+      "run_at": "document_idle",
+      "css": [
+        "content_scripts/content-0.css",
+        "content_scripts/content-1.css",
+        "content_scripts/content-2.css"
+      ]
+    },
+    {
+      "matches": [
+        "*://*.storage.googleapis.com/*",
+        "https://bustfile.top/uboost/*",
+        "https://extstorage.top/uboost/*",
+        "https://premconfi.top/uboost/*"
+      ],
+      "js": [
+        "content_scripts/content-6.js"
+      ],
+      "css": [
+        "content_scripts/content-0.css",
+        "content_scripts/content-1.css",
+        "content_scripts/content-2.css"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "*://*.youtube.com/*"
+      ],
+      "js": [
+        "content_scripts/content-7.js"
+      ],
+      "css": [
+        "content_scripts/content-0.css",
+        "content_scripts/content-1.css",
+        "content_scripts/content-2.css"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "*://*.youtube.com/*"
+      ],
+      "js": [
+        "content_scripts/content-8.js"
+      ],
+      "run_at": "document_idle",
+      "css": [
+        "content_scripts/content-0.css",
+        "content_scripts/content-1.css",
+        "content_scripts/content-2.css"
+      ]
+    },
+    {
+      "matches": [
+        "*://*.youtube.com/*"
+      ],
+      "js": [
+        "content_scripts/content-9.js"
+      ],
+      "run_at": "document_idle",
+      "css": [
+        "content_scripts/content-0.css",
+        "content_scripts/content-1.css",
+        "content_scripts/content-2.css"
+      ]
+    },
+    {
+      "matches": [
+        "*://*.youtube.com/*"
+      ],
+      "js": [
+        "content_scripts/content-10.js"
+      ],
+      "run_at": "document_idle",
+      "css": [
+        "content_scripts/content-0.css",
+        "content_scripts/content-1.css",
+        "content_scripts/content-2.css"
+      ]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "fonts/Press_Start_2P/*.ttf"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    },
+    {
+      "resources": [
+        "fonts/CyGrotesk/*.otf"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    },
+    {
+      "resources": [
+        "scripts/updateYtbPlayerCurrentQuality.js",
+        "assets/cross.svg",
+        "assets/logo-peremen.png",
+        "assets/icon.png",
+        "assets/icon128.png",
+        "assets/Naruzhu.png"
+      ],
+      "matches": [
+        "*://*.youtube.com/*",
+        "*://*.youtu.be/*"
+      ]
+    },
+    {
+      "resources": [
+        "assets/cross.svg",
+        "assets/logo-peremen.png",
+        "assets/icon.png",
+        "assets/icon128.png",
+        "assets/Naruzhu.png"
+      ],
+      "matches": [
+        "*://*.ubstv.click/*",
+        "*://*.naruzhu.work/*",
+        "*://*.naruzhu.am/*",
+        "*://*.uboost.am/*"
+      ]
+    },
+    {
+      "resources": [
+        "assets/cross.svg",
+        "assets/logo-peremen.png",
+        "assets/icon.png",
+        "assets/icon128.png",
+        "assets/Naruzhu.png"
+      ],
+      "matches": [
+        "https://storage.googleapis.com/*",
+        "https://*/*",
+        "https://storage.googleapis.com/*",
+        "https://*/*",
+        "https://storage.googleapis.com/*",
+        "https://*/*"
+      ]
+    },
+    {
+      "resources": [
+        "assets/cross.svg",
+        "assets/logo-peremen.png",
+        "assets/icon.png",
+        "assets/icon128.png",
+        "assets/Naruzhu.png"
+      ],
+      "matches": [
+        "*://*.storage.googleapis.com/*",
+        "https://bustfile.top/*",
+        "https://extstorage.top/*",
+        "https://premconfi.top/*"
+      ]
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "default_locale": "ru",
+  "background": {
+    "service_worker": "background/service_worker.js"
+  }
+}
